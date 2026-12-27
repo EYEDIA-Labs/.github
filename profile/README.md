@@ -1,5 +1,6 @@
 # EYEDIA — Digital Engineering, KI-Agenten & Offene Standards
-
+**TL;DR:** **EYEDIA Labs** entwickelt Open-Source-Tools und Referenzimplementierungen rund um **MCP, A2A, WebMCP und GEO/AEO** – für KI-Systeme, die DSGVO-konform und nachvollziehbar im DACH-Mittelstand funktionieren.  
+**Direkt starten:** Website-AI-Readiness prüfen → **[`eyedia-mcp`](https://github.com/EYEDIA-Labs/eyedia-mcp)** · Projekt besprechen → **[eyedia.de/kontakt](https://eyedia.de/kontakt)**
 **Praxistaugliche Web-Plattformen, Cloud-Architekturen und autonome KI-Systeme für den Mittelstand im DACH-Raum.**
 
 Aus Köln entwickeln wir digitale Produkte und Schnittstellen, die nicht nur gut aussehen, sondern messbar funktionieren – **ohne Wasserkopf, DSGVO-konform und auf offenen Standards aufgebaut**. Auf GitHub teilen wir in **EYEDIA Labs** Referenzimplementierungen, Werkzeuge und Best Practices aus unserer täglichen Projektarbeit.
