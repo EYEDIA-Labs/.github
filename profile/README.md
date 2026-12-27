@@ -18,21 +18,6 @@ Aus Köln entwickeln wir digitale Produkte und Schnittstellen, die nicht nur gut
 In unseren öffentlichen Repositories finden Entwickler, IT-Verantwortliche und Entscheider direkt nutzbare Bausteine – zum Testen, Auditieren und Weiterentwickeln:
 
 * **[`eyedia-mcp`](https://github.com/EYEDIA-Labs/eyedia-mcp)** – Öffentlicher Model Context Protocol (MCP) Server & Website AI Readiness Checker zur Analyse von Websites auf KI-Sichtbarkeit, GEO/AEO und offene Standards.
----
-
-### EYEDIA Labs: Open Source & Referenzen
-
-In unseren öffentlichen Repositories finden Entwickler, IT-Verantwortliche und Entscheider direkt nutzbare Bausteine – zum Testen, Auditieren und Weiterentwickeln:
-
-* **[Repo-Name 1 – z. B. `ai-readiness-checklist`]** – *Kurze Beschreibung in 1 Satz, z. B.: Praxis-Leitfaden und technischer Check für GEO/AEO und KI-Sichtbarkeit moderner Websites.*
-* **[Repo-Name 2 – z. B. `mcp-reference-templates`]** – *Kurze Beschreibung in 1 Satz, z. B.: DSGVO-bewusste Vorlagen und Referenzimplementierungen für Model Context Protocol (MCP) Server.*
-* **[Repo-Name 3 – z. B. `nextjs-starter-kit`]** – *Kurze Beschreibung in 1 Satz, z. B.: Produktionsnahes Basis-Setup für performante B2B-Webplattformen.*
-
-### EYEDIA Labs: Open Source & Referenzen
-
-In unseren öffentlichen Repositories finden Entwickler, IT-Verantwortliche und Entscheider direkt nutzbare Bausteine – zum Testen, Auditieren und Weiterentwickeln:
-
-* **[`eyedia-mcp`](https://github.com/EYEDIA-Labs/eyedia-mcp)** – Öffentlicher Model Context Protocol (MCP) Server & Website AI Readiness Checker zur Analyse von Websites auf KI-Sichtbarkeit, GEO/AEO und offene Standards.
 
 ---
 
