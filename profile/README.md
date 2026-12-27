@@ -13,6 +13,11 @@ Aus Köln entwickeln wir digitale Produkte und Schnittstellen, die nicht nur gut
 * **GEO / AEO & AI-Readiness:** Technische Optimierung von Websites und Datenstrukturen für die nächste Generation der Suche (Generative & Answer Engine Optimization).
 * **Eigene Produkte & Lösungen:** Hinter vielen unserer Open-Source-Komponenten stehen reale Praxiserfahrungen aus eigenen Produkten wie **eyebot** und **Atrium CRM**.
 
+### EYEDIA Labs: Open Source & Referenzen
+
+In unseren öffentlichen Repositories finden Entwickler, IT-Verantwortliche und Entscheider direkt nutzbare Bausteine – zum Testen, Auditieren und Weiterentwickeln:
+
+* **[`eyedia-mcp`](https://github.com/EYEDIA-Labs/eyedia-mcp)** – Öffentlicher Model Context Protocol (MCP) Server & Website AI Readiness Checker zur Analyse von Websites auf KI-Sichtbarkeit, GEO/AEO und offene Standards.
 ---
 
 ### EYEDIA Labs: Open Source & Referenzen
