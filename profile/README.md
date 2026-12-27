@@ -23,7 +23,11 @@ In unseren öffentlichen Repositories finden Entwickler, IT-Verantwortliche und 
 * **[Repo-Name 2 – z. B. `mcp-reference-templates`]** – *Kurze Beschreibung in 1 Satz, z. B.: DSGVO-bewusste Vorlagen und Referenzimplementierungen für Model Context Protocol (MCP) Server.*
 * **[Repo-Name 3 – z. B. `nextjs-starter-kit`]** – *Kurze Beschreibung in 1 Satz, z. B.: Produktionsnahes Basis-Setup für performante B2B-Webplattformen.*
 
-> *Tipp: Sobald neue Referenzprojekte aus EYEDIA Labs veröffentlicht werden, findest du sie hier und direkt angepinnt in dieser Organisation.*
+### EYEDIA Labs: Open Source & Referenzen
+
+In unseren öffentlichen Repositories finden Entwickler, IT-Verantwortliche und Entscheider direkt nutzbare Bausteine – zum Testen, Auditieren und Weiterentwickeln:
+
+* **[`eyedia-mcp`](https://github.com/EYEDIA-Labs/eyedia-mcp)** – Öffentlicher Model Context Protocol (MCP) Server & Website AI Readiness Checker zur Analyse von Websites auf KI-Sichtbarkeit, GEO/AEO und offene Standards.
 
 ---
 
